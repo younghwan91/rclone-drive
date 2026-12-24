@@ -28,7 +28,7 @@ python3 -m http.server 8000
 | 파일 | 내용 |
 |---|---|
 | `index.html` | 소개 — 소유자 본인 한 사람이 자기 Google Drive를 백업·동기화하는 데 쓰는 개인용 애플리케이션이며, 제3자에게 제공하는 서비스가 아님을 안내합니다 |
-| `privacy.html` | 개인정보처리방침 — 소유자 본인 계정의 파일만 다루고 제3자·분석·광고주에게 데이터를 보내지 않으며, 파일 사본과 토큰을 소유자 기기에만 보관합니다. Google API Services User Data Policy(Limited Use 포함)를 준수합니다 |
+| `privacy.html` | 개인정보처리방침 — 소유자 본인 계정의 파일만 다루고 제3자·분석 서비스·광고주에게 데이터를 보내지 않으며, 파일 사본과 토큰을 소유자 기기에만 보관합니다. Google API Services User Data Policy(Limited Use 포함)를 준수합니다 |
 | `terms.html` | 이용약관 — 소유자 본인만 쓰는 개인용이며 보증 없이 있는 그대로 제공합니다. Google Drive 이용에는 Google의 약관이 적용됩니다 |
 
 ## 개인정보와 권한 철회
