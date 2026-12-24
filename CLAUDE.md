@@ -9,4 +9,4 @@
 ## 고칠 때
 - 파일 이름을 바꾸지 않는다. 동의 화면에 등록된 URL 이 깨진다.
 - 방침 문구는 실제 rclone 사용과 맞아야 한다. 사용 방식이 바뀌면(예: 다른 클라우드로도 복사) `privacy.html` 을 고친다. 방침 내용은 README 에 옮겨 적지 않는다.
-- PR 전에 HTML 을 검증한다(출력이 없으면 통과): `for f in *.html; do curl -s -H 'Content-Type: text/html; charset=utf-8' --data-binary @"$f" 'https://validator.w3.org/nu/?out=gnu'; done`
+- PR 전에 HTML 을 검증한다(종료 코드 0 이면 통과): `npx --yes html-validate@11 --preset standard *.html`
